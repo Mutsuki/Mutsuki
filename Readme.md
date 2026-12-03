@@ -26,6 +26,8 @@
 
 </details>
 
+贡献日历：[Ricoui contribution-graph](https://blocks.ricoui.com/r/contribution-graph.json) → `contrib-widget/` 构建为 `assets/contrib-graph/bundle.js`，由 GitHub Actions 在 Pages 部署前自动打包。
+
 <p align="center">
   <a href="https://www.koojiafeng.com">🌐 博客</a> ·
   <a href="https://www.koojiafeng.com/about/">📝 关于</a> ·

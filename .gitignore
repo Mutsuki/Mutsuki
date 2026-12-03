@@ -1,0 +1,3 @@
+contrib-widget/node_modules
+contrib-test
+**/node_modules

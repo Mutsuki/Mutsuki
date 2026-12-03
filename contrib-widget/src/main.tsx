@@ -82,8 +82,14 @@ function showFallback() {
   if (root) root.hidden = true;
   if (img instanceof HTMLImageElement) {
     img.hidden = false;
-    img.src = 'https://ghchart.rshah.org/Mutsuki';
+    if (!img.src) img.src = 'https://ghchart.rshah.org/Mutsuki';
   }
+}
+
+function revealRicoui(root: HTMLElement) {
+  const img = document.getElementById('gh-chart');
+  root.hidden = false;
+  if (img instanceof HTMLImageElement) img.hidden = true;
 }
 
 async function boot() {
@@ -97,6 +103,7 @@ async function boot() {
   }
 
   root.setAttribute('aria-busy', 'false');
+  revealRicoui(root);
 
   try {
     mountContributionGraph(root, days, endDate);

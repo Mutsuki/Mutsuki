@@ -174,6 +174,10 @@
             overflow: hidden;
         }
 
+        .ricoui-mount[hidden] {
+            display: none;
+        }
+
         .ricoui-mount .mutsuki-contrib-graph {
             margin: 0 auto;
         }
@@ -318,8 +322,8 @@
         <div class="m-card">
             <div class="mc-head">CONTRIBUTIONS</div>
             <div class="mc-body" style="padding:0; overflow:visible;">
-                <div id="contrib-ricoui-root" class="ricoui-mount" aria-busy="true"></div>
-                <img id="gh-chart" class="contrib-fallback" src="https://ghchart.rshah.org/Mutsuki" alt="Contributions" hidden>
+                <div id="contrib-ricoui-root" class="ricoui-mount" aria-busy="true" hidden></div>
+                <img id="gh-chart" class="contrib-fallback" src="https://ghchart.rshah.org/Mutsuki" alt="GitHub contributions chart" decoding="async" loading="lazy">
             </div>
         </div>
 

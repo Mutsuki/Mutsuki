@@ -6,6 +6,9 @@ import tailwindcss from '@tailwindcss/vite';
 const rootDir = import.meta.dirname;
 
 export default defineConfig({
+  define: {
+    'process.env.NODE_ENV': JSON.stringify('production'),
+  },
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {

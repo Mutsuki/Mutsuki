@@ -104,13 +104,13 @@
       "deployments_url": "https://api.github.com/repos/Mutsuki/Mutsuki/deployments",
       "created_at": "2022-12-03T14:24:10Z",
       "updated_at": "2026-12-03T09:19:18Z",
-      "pushed_at": "2026-12-03T23:27:40Z",
+      "pushed_at": "2026-12-04T12:42:42Z",
       "git_url": "git://github.com/Mutsuki/Mutsuki.git",
       "ssh_url": "git@github.com:Mutsuki/Mutsuki.git",
       "clone_url": "https://github.com/Mutsuki/Mutsuki.git",
       "svn_url": "https://github.com/Mutsuki/Mutsuki",
       "homepage": "https://mutsuki.github.io/",
-      "size": 488062,
+      "size": 488082,
       "stargazers_count": 1,
       "watchers_count": 1,
       "language": "JavaScript",
@@ -4493,6 +4493,58 @@
   ],
   "ev": [
     {
+      "id": "29141834858",
+      "type": "PushEvent",
+      "actor": {
+        "id": 299070,
+        "login": "Mutsuki",
+        "display_login": "Mutsuki",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Mutsuki",
+        "avatar_url": "https://avatars.githubusercontent.com/u/299070?"
+      },
+      "repo": {
+        "id": 573816613,
+        "name": "Mutsuki/Mutsuki",
+        "url": "https://api.github.com/repos/Mutsuki/Mutsuki"
+      },
+      "payload": {
+        "repository_id": 573816613,
+        "push_id": 52956481394,
+        "ref": "refs/heads/main",
+        "head": "e095696e18bd5fc34a3d6d86ad9512fff3854c9b",
+        "before": "fcd3991237fec0aa0efd40ae5fd731aff9cef4f1"
+      },
+      "public": true,
+      "created_at": "2026-12-03T09:47:46Z"
+    },
+    {
+      "id": "29136044619",
+      "type": "PushEvent",
+      "actor": {
+        "id": 299070,
+        "login": "Mutsuki",
+        "display_login": "Mutsuki",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Mutsuki",
+        "avatar_url": "https://avatars.githubusercontent.com/u/299070?"
+      },
+      "repo": {
+        "id": 573816613,
+        "name": "Mutsuki/Mutsuki",
+        "url": "https://api.github.com/repos/Mutsuki/Mutsuki"
+      },
+      "payload": {
+        "repository_id": 573816613,
+        "push_id": 52948910143,
+        "ref": "refs/heads/main",
+        "head": "fcd3991237fec0aa0efd40ae5fd731aff9cef4f1",
+        "before": "74e328b6754500fa6aa10abf9af2ec6ed099a310"
+      },
+      "public": true,
+      "created_at": "2026-12-03T08:45:40Z"
+    },
+    {
       "id": "29054586990",
       "type": "PushEvent",
       "actor": {
@@ -6043,8 +6095,12 @@
     {
       "date": "2026-12-04",
       "count": 0
+    },
+    {
+      "date": "2026-12-05",
+      "count": 0
     }
   ],
   "cgTotal": 456,
-  "updated_at": "2026-12-04T12:42:38.803Z"
+  "updated_at": "2026-12-05T05:48:24.143Z"
 }

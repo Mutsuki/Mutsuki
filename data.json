@@ -104,13 +104,13 @@
       "deployments_url": "https://api.github.com/repos/Mutsuki/Mutsuki/deployments",
       "created_at": "2022-12-03T14:24:10Z",
       "updated_at": "2026-12-03T09:19:18Z",
-      "pushed_at": "2026-12-18T03:45:04Z",
+      "pushed_at": "2026-12-19T03:41:12Z",
       "git_url": "git://github.com/Mutsuki/Mutsuki.git",
       "ssh_url": "git@github.com:Mutsuki/Mutsuki.git",
       "clone_url": "https://github.com/Mutsuki/Mutsuki.git",
       "svn_url": "https://github.com/Mutsuki/Mutsuki",
       "homepage": "https://mutsuki.github.io/",
-      "size": 487887,
+      "size": 487910,
       "stargazers_count": 1,
       "watchers_count": 1,
       "language": "JavaScript",
@@ -357,7 +357,7 @@
       "releases_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/releases{/id}",
       "deployments_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/deployments",
       "created_at": "2023-04-07T05:21:11Z",
-      "updated_at": "2026-12-18T03:23:18Z",
+      "updated_at": "2026-12-19T13:08:54Z",
       "pushed_at": "2026-12-14T03:06:34Z",
       "git_url": "git://github.com/fastapi-practices/fastapi-best-architecture.git",
       "ssh_url": "git@github.com:fastapi-practices/fastapi-best-architecture.git",
@@ -365,8 +365,8 @@
       "svn_url": "https://github.com/fastapi-practices/fastapi-best-architecture",
       "homepage": "https://docs.fba.wu-clan.cc",
       "size": 31586,
-      "stargazers_count": 2647,
-      "watchers_count": 2647,
+      "stargazers_count": 2648,
+      "watchers_count": 2648,
       "language": "Python",
       "has_issues": true,
       "has_projects": false,
@@ -402,7 +402,7 @@
       "visibility": "public",
       "forks": 397,
       "open_issues": 10,
-      "watchers": 2647,
+      "watchers": 2648,
       "default_branch": "master",
       "permissions": {
         "admin": false,
@@ -2454,13 +2454,13 @@
       "deployments_url": "https://api.github.com/repos/fastapi-practices/fastapi_best_architecture_docs/deployments",
       "created_at": "2024-09-11T02:58:21Z",
       "updated_at": "2026-11-28T23:39:45Z",
-      "pushed_at": "2026-12-16T03:27:10Z",
+      "pushed_at": "2026-12-19T16:24:30Z",
       "git_url": "git://github.com/fastapi-practices/fastapi_best_architecture_docs.git",
       "ssh_url": "git@github.com:fastapi-practices/fastapi_best_architecture_docs.git",
       "clone_url": "https://github.com/fastapi-practices/fastapi_best_architecture_docs.git",
       "svn_url": "https://github.com/fastapi-practices/fastapi_best_architecture_docs",
       "homepage": "https://fastapi-practices.github.io/fastapi_best_architecture_docs/",
-      "size": 10346,
+      "size": 10829,
       "stargazers_count": 4,
       "watchers_count": 4,
       "language": "JavaScript",
@@ -4592,34 +4592,6 @@
   ],
   "cg": [
     {
-      "date": "2025-12-14",
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 1
-    },
-    {
-      "date": "2025-12-16",
-      "count": 1
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 0
-    },
-    {
-      "date": "2025-12-19",
-      "count": 1
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0
-    },
-    {
       "date": "2025-12-21",
       "count": 0
     },
@@ -6074,8 +6046,12 @@
     {
       "date": "2026-12-19",
       "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0
     }
   ],
   "cgTotal": 463,
-  "updated_at": "2026-12-19T03:41:10.546Z"
+  "updated_at": "2026-12-20T03:26:35.115Z"
 }

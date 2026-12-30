@@ -220,13 +220,13 @@
       "deployments_url": "https://api.github.com/repos/Mutsuki/Mutsuki/deployments",
       "created_at": "2022-12-03T14:24:10Z",
       "updated_at": "2026-12-03T09:19:18Z",
-      "pushed_at": "2026-12-28T04:30:58Z",
+      "pushed_at": "2026-12-29T05:44:03Z",
       "git_url": "git://github.com/Mutsuki/Mutsuki.git",
       "ssh_url": "git@github.com:Mutsuki/Mutsuki.git",
       "clone_url": "https://github.com/Mutsuki/Mutsuki.git",
       "svn_url": "https://github.com/Mutsuki/Mutsuki",
       "homepage": "https://mutsuki.github.io/",
-      "size": 488003,
+      "size": 488026,
       "stargazers_count": 1,
       "watchers_count": 1,
       "language": "JavaScript",
@@ -473,7 +473,7 @@
       "releases_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/releases{/id}",
       "deployments_url": "https://api.github.com/repos/fastapi-practices/fastapi-best-architecture/deployments",
       "created_at": "2023-04-07T05:21:11Z",
-      "updated_at": "2026-12-27T11:07:01Z",
+      "updated_at": "2026-12-29T19:28:38Z",
       "pushed_at": "2026-12-27T13:08:27Z",
       "git_url": "git://github.com/fastapi-practices/fastapi-best-architecture.git",
       "ssh_url": "git@github.com:fastapi-practices/fastapi-best-architecture.git",
@@ -490,7 +490,7 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": true,
-      "forks_count": 397,
+      "forks_count": 396,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
@@ -516,7 +516,7 @@
         "sqlalchemy"
       ],
       "visibility": "public",
-      "forks": 397,
+      "forks": 396,
       "open_issues": 10,
       "watchers": 2653,
       "default_branch": "master",
@@ -2804,13 +2804,13 @@
       "deployments_url": "https://api.github.com/repos/fastapi-practices/fastapi-oauth20/deployments",
       "created_at": "2024-01-24T02:36:16Z",
       "updated_at": "2026-11-28T23:39:45Z",
-      "pushed_at": "2026-07-28T08:06:00Z",
+      "pushed_at": "2026-12-29T08:33:01Z",
       "git_url": "git://github.com/fastapi-practices/fastapi-oauth20.git",
       "ssh_url": "git@github.com:fastapi-practices/fastapi-oauth20.git",
       "clone_url": "https://github.com/fastapi-practices/fastapi-oauth20.git",
       "svn_url": "https://github.com/fastapi-practices/fastapi-oauth20",
       "homepage": "https://fastapi-practices.github.io/fastapi-oauth20/",
-      "size": 3019,
+      "size": 3151,
       "stargazers_count": 20,
       "watchers_count": 20,
       "language": "Python",
@@ -6305,8 +6305,12 @@
     {
       "date": "2026-12-29",
       "count": 2
+    },
+    {
+      "date": "2026-12-30",
+      "count": 0
     }
   ],
   "cgTotal": 460,
-  "updated_at": "2026-12-29T05:44:01.441Z"
+  "updated_at": "2026-12-30T04:44:46.414Z"
 }
